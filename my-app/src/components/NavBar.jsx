@@ -26,7 +26,11 @@ function Navbar() {
         <h2 className="navbar-title">{t("organization")}</h2>
         <div className="navbar-actions">
           <TranslationButton />
-          <button className="button" onClick={handleLogout}>
+          <button
+            className="button"
+            onClick={handleLogout}
+            style={{ minWidth: "125px" }}
+          >
             {t("logout")}
           </button>
         </div>

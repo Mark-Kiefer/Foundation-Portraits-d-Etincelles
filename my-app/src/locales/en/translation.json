@@ -12,5 +12,39 @@
   "password_invalid": "Password cannot be empty",
   "invalid_credentials": "Invalid login credentials",
   "error_retrieving_profile": "Unable to retrieve your user profile",
-  "error_general": "Something went wrong. Please try again"
+  "error_general": "Something went wrong. Please try again",
+  "dashboard_message": "Manage your volunteer information and activities.",
+  "dashboard_availability": "Volunteer Availability",
+  "dashboard_availability_message": "Let us know your current availability to volunteer.",
+  "volunteer_activities": "Volunteer Activities",
+  "volunteer_activities_message": "Select the types of volunteer work you participate in.",
+  "save_changes": "Save Changes",
+  "volunteer_changes_saved": "Your volunteer information has been updated!",
+  "loading": "Loading...",
+  "saving": "Saving...",
+  "volunteer_load_error": "Unable to load volunteer information.",
+  "volunteer_save_error": "Unable to save volunteer information.",
+  "dashboard": {
+    "status": {
+      "available": {
+        "label": "Active and available",
+        "description": "I'm currently available to volunteer."
+      },
+      "unavailable": {
+        "label": "Temporarily unavailable",
+        "description": "I'm taking a temporary break from volunteering."
+      },
+      "inactive": {
+        "label": "Inactive",
+        "description": "I'm currently not volunteering."
+      }
+    }
+  },
+  "volunteerTypes": {
+    "Photographer": "Photographer",
+    "Photo Editing": "Photo Editing / Retouching",
+    "Call Centre": "Call Centre",
+    "Board Of Directors": "Board of Directors",
+    "Administrative Tasks": "Administrative Tasks"
+  }
 }

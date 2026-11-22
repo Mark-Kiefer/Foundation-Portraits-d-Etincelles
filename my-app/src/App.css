@@ -127,3 +127,114 @@
 .button:active {
   transform: translateY(1px);
 }
+
+/* Dashboard styles */
+.dashboard {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+.dashboard-header {
+  margin-bottom: 32px;
+}
+
+.dashboard-header h1 {
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+
+.dashboard-header p {
+  color: #666;
+}
+
+.dashboard-section {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.dashboard-section h2 {
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.section-description {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.status-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.status-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s;
+}
+
+.status-option.selected,
+.activity-option.selected {
+  border-color: #4caf50;
+  background-color: #f3faf3;
+}
+
+.status-option input,
+.activity-option input {
+  margin-top: 3px;
+  accent-color: #4caf50;
+}
+
+.option-title {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.option-description {
+  display: block;
+  font-size: 13px;
+  color: #666;
+}
+
+.activity-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.activity-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s;
+}
+
+.save-button {
+  padding: 12px 24px;
+}
+
+@media (max-width: 600px) {
+  .activity-options {
+    grid-template-columns: 1fr;
+  }
+}

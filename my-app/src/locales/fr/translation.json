@@ -12,5 +12,39 @@
   "password_invalid": "Le mot de passe ne peut pas être vide",
   "invalid_credentials": "Identifiants de connexion invalides",
   "error_retrieving_profile": "Impossible de récupérer votre profil utilisateur",
-  "error_general": "Une erreur s'est produite. Veuillez réessayer."
+  "error_general": "Une erreur s'est produite. Veuillez réessayer.",
+  "dashboard_message": "Gérez vos informations et activités de bénévolat.",
+  "dashboard_availability": "Disponibilité des bénévoles",
+  "dashboard_availability_message": "Veuillez nous indiquer vos disponibilités actuelles pour faire du bénévolat.",
+  "volunteer_activities": "Activités bénévoles",
+  "volunteer_activities_message": "Sélectionnez les types de bénévolat auxquels vous participez.",
+  "save_changes": "Enregistrer les modifications",
+  "volunteer_changes_saved": "Vos informations de bénévole ont été mises à jour!",
+  "loading": "Chargement...",
+  "saving": "Économie...",
+  "volunteer_load_error": "Impossible de charger les informations des bénévoles.",
+  "volunteer_save_error": "Impossible d'enregistrer les informations des bénévoles.",
+  "dashboard": {
+    "status": {
+      "available": {
+        "label": "Actif et disponible",
+        "description": "Je suis actuellement disponible pour faire du bénévolat."
+      },
+      "unavailable": {
+        "label": "Temporairement indisponible",
+        "description": "Je prends une pause temporaire du bénévolat."
+      },
+      "inactive": {
+        "label": "Inactif",
+        "description": "Je ne fais actuellement pas de bénévolat."
+      }
+    }
+  },
+  "volunteerTypes": {
+    "Photographer": "Photographe",
+    "Photo Editing": "Retouche et édition de photos",
+    "Call Centre": "Centre d’appels",
+    "Board Of Directors": "Conseil d’administration",
+    "Administrative Tasks": "Tâches administratives"
+  }
 }

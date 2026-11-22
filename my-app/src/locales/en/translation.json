@@ -1,0 +1,16 @@
+{
+  "organization": "Foundation Portraits of Sparks",
+  "welcome": "Welcome",
+  "email": "Email",
+  "email placeholder": "you@example.com",
+  "password": "Password",
+  "password placeholder": "Your Password",
+  "login": "Log In",
+  "logout": "Logout",
+  "logged_out": "You have successfully logged out.",
+  "email_invalid": "Please eneter a valid email address",
+  "password_invalid": "Password cannot be empty",
+  "invalid_credentials": "Invalid login credentials",
+  "error_retrieving_profile": "Unable to retrieve your user profile",
+  "error_general": "Something went wrong. Please try again"
+}

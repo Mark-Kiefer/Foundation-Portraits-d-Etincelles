@@ -24,6 +24,35 @@
   "saving": "Saving...",
   "volunteer_load_error": "Unable to load volunteer information.",
   "volunteer_save_error": "Unable to save volunteer information.",
+  "contributions_add": "Add a Contribution",
+  "contributions_edit": "Edit a Contribution",
+  "my_contributions": "My Contributions",
+  "contributions_unknown_activity": "Unknown activity",
+  "contributions_activity_type": "Activity type",
+  "contributions_load_error": "Could not load your contributions.",
+  "contributions_saved": "Contribution saved.",
+  "contributions_save_error": "Could not save this contribution. Please try again.",
+  "contributions_confirm_delete": "Delete this contribution?",
+  "contributions_deleted": "Contribution deleted.",
+  "contributions_delete_error": "Could not delete this contribution.",
+  "contributions_close_form": "Close form",
+  "contributions_select_activity": "Select an activity",
+  "contributions_date": "Date completed",
+  "contributions_duration": "Time spent",
+  "contributions_hours": "Hours",
+  "contributions_minutes": "Minutes",
+  "contributions_description": "Description (optional)",
+  "contributions_description_placeholder": "Briefly describe what you worked on...",
+  "contributions_estimated_value": "Estimated contribution value",
+  "contributions_no_types": "No activities are currently available.",
+  "cancel": "Cancel",
+  "save": "Save",
+  "contributions_total_time": "Total volunteer time",
+  "contributions_total_value": "Estimated contribution value",
+  "contributions_empty": "You haven't recorded any contributions yet. Use the + button to add your first one.",
+  "contributions_history": "Contribution history",
+  "edit": "Edit",
+  "delete": "Delete",
   "dashboard": {
     "status": {
       "available": {
@@ -46,5 +75,12 @@
     "Call Centre": "Call Centre",
     "Board Of Directors": "Board of Directors",
     "Administrative Tasks": "Administrative Tasks"
+  },
+  "activities": {
+    "travel": "Travel",
+    "photography": "Photography",
+    "photo_editing": "Photo editing",
+    "call_center": "Call center",
+    "admin": "Admin"
   }
 }

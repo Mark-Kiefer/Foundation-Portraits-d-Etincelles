@@ -24,6 +24,35 @@
   "saving": "Économie...",
   "volunteer_load_error": "Impossible de charger les informations des bénévoles.",
   "volunteer_save_error": "Impossible d'enregistrer les informations des bénévoles.",
+  "contributions_add": "Ajouter une contribution",
+  "contributions_edit": "Modifier une contribution",
+  "my_contributions": "Mes contributions",
+  "contributions_unknown_activity": "Activité inconnue",
+  "contributions_activity_type": "Type d'activité",
+  "contributions_load_error": "Impossible de charger vos contributions.",
+  "contributions_saved": "Cotisation économisée.",
+  "contributions_save_error": "Impossible d'enregistrer cette contribution. Veuillez réessayer.",
+  "contributions_confirm_delete": "Supprimer cette contribution ?",
+  "contributions_deleted": "Contribution supprimée.",
+  "contributions_delete_error": "Impossible de supprimer cette contribution.",
+  "contributions_close_form": "Fermer le formulaire",
+  "contributions_select_activity": "Sélectionnez une activité",
+  "contributions_date": "Date de fin",
+  "contributions_duration": "Temps passé",
+  "contributions_hours": "Heures",
+  "contributions_minutes": "Minutes",
+  "contributions_description": "Description (facultatif)",
+  "contributions_description_placeholder": "Décrivez brièvement ce sur quoi vous avez travaillé...",
+  "contributions_estimated_value": "Valeur estimée de la contribution",
+  "contributions_no_types": "Aucune activité n'est disponible pour le moment.",
+  "cancel": "Annuler",
+  "save": "Sauvegarder",
+  "contributions_total_time": "Temps total de bénévolat",
+  "contributions_total_value": "Valeur estimée de la contribution",
+  "contributions_empty": "Vous n'avez encore enregistré aucune contribution. Utilisez le bouton + pour ajouter votre première contribution.",
+  "contributions_history": "Historique des contributions",
+  "edit": "Modifier",
+  "delete": "Supprimer",
   "dashboard": {
     "status": {
       "available": {
@@ -46,5 +75,12 @@
     "Call Centre": "Centre d’appels",
     "Board Of Directors": "Conseil d’administration",
     "Administrative Tasks": "Tâches administratives"
+  },
+  "activities": {
+    "travel": "Déplacements",
+    "photography": "Photographie",
+    "photo_editing": "Retouche photo",
+    "call_center": "Centre d'appels",
+    "admin": "Administration"
   }
 }

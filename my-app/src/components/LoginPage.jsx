@@ -51,6 +51,8 @@ function LoginPage() {
         password: password,
       });
 
+      console.log(error?.code, error?.status, error?.message);
+
       if (error) {
         toast.error(`${t("invalid_credentials")}`);
         return;

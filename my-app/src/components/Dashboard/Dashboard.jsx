@@ -2,26 +2,13 @@ import { useState, useEffect } from "react";
 import { toast } from "react-toastify";
 import { useTranslation } from "react-i18next";
 import { supabase } from "../../supabaseClient";
-
 import { useAuth } from "../../context/AuthContext";
 
-const volunteerStatuses = [
-  {
-    value: "available",
-    labelKey: "dashboard.status.available.label",
-    descriptionKey: "dashboard.status.available.description",
-  },
-  {
-    value: "unavailable",
-    labelKey: "dashboard.status.unavailable.label",
-    descriptionKey: "dashboard.status.unavailable.description",
-  },
-  {
-    value: "inactive",
-    labelKey: "dashboard.status.inactive.label",
-    descriptionKey: "dashboard.status.inactive.description",
-  },
-];
+import DashboardHeader from "./DashboardHeader";
+import AvailabilitySection from "./AvailabilitySection";
+import VolunteerActivitiesSection from "./VolunteerActivitiesSection";
+import SaveButton from "./SaveButton";
+import ContributionsSection from "./ContributionsSection/ContributionsSection";
 
 const volunteerTypes = [
   "Photographer",
@@ -215,79 +202,19 @@ function DashBoard() {
 
   return (
     <div className="dashboard">
-      <div className="dashboard-header">
-        <h1>
-          {t("welcome")}, {profile?.full_name}!
-        </h1>
-        <p>{t("dashboard_message")}</p>
-      </div>
+      <DashboardHeader fullName={profile?.full_name} />
 
-      <section className="dashboard-section">
-        <h2>{t("dashboard_availability")}</h2>
-        <p className="section-description">
-          {t("dashboard_availability_message")}
-        </p>
+      <AvailabilitySection status={status} onStatusChange={setStatus} />
 
-        <div className="status-options">
-          {volunteerStatuses.map((option) => (
-            <label
-              key={option.value}
-              className={`status-option ${
-                status === option.value ? "selected" : ""
-              }`}
-            >
-              <input
-                type="radio"
-                name="volunteer-status"
-                value={option.value}
-                checked={status === option.value}
-                onChange={() => setStatus(option.value)}
-              />
+      <VolunteerActivitiesSection
+        volunteerTypes={volunteerTypes}
+        selectedTypes={selectedTypes}
+        onTypeChange={handleTypeChange}
+      />
 
-              <div>
-                <span className="option-title">{t(option.labelKey)}</span>
-                <span className="option-description">
-                  {t(option.descriptionKey)}
-                </span>
-              </div>
-            </label>
-          ))}
-        </div>
-      </section>
+      <SaveButton saving={saving} onSave={handleSave} />
 
-      <section className="dashboard-section">
-        <h2>{t("volunteer_activities")}</h2>
-        <p className="section-description">
-          {t("volunteer_activities_message")}
-        </p>
-
-        <div className="activity-options">
-          {volunteerTypes.map((type) => (
-            <label
-              key={type}
-              className={`activity-option ${
-                selectedTypes.includes(type) ? "selected" : ""
-              }`}
-            >
-              <input
-                type="checkbox"
-                checked={selectedTypes.includes(type)}
-                onChange={() => handleTypeChange(type)}
-              />
-
-              <span>{t(`volunteerTypes.${type}`)}</span>
-            </label>
-          ))}
-        </div>
-      </section>
-
-      <button
-        className="button save-button"
-        onClick={handleSave}
-        disabled={saving}
-      >
-        {saving ? t("saving") : t("save_changes")}
-      </button>
+      <ContributionsSection />
     </div>
   );
 }

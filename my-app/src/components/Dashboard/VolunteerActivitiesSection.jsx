@@ -11,7 +11,7 @@ function VolunteerActivitiesSection({
     <section className="light-box dashboard-section">
       <h2>{t("volunteer_activities")}</h2>
 
-      <p className="section-description">{t("volunteer_activities_message")}</p>
+      <p className="light-font">{t("volunteer_activities_message")}</p>
 
       <div className="four-wide-grid">
         {volunteerTypes.map((type) => (

@@ -1,5 +1,5 @@
 {
-  "organization": "Foundation Portraits of Sparks",
+  "organization": "Fondation Portraits d'Étincelles",
   "welcome": "Welcome",
   "email": "Email",
   "email placeholder": "you@example.com",
@@ -53,6 +53,20 @@
   "contributions_history": "Contribution history",
   "edit": "Edit",
   "delete": "Delete",
+  "code_of_conduct": "Code of Conduct",
+  "code_of_conduct_not_available": "Code of conduct not available",
+  "current_version": "Current version: ",
+  "code_of_conduct_view": "View code of conduct",
+  "code_of_conduct_last_signed": "Code of conduct last signed: ",
+  "code_of_conduct_next_renewal": "Code of conduct next renewal date: ",
+  "code_of_conduct_sign_required": "Your signature is required",
+  "code_of_conduct_agree": "Agree to the code of conduct",
+  "code_of_conduct_sign": "Sign",
+  "code_of_conduct_current": "Code of conduct up to date",
+  "code_of_conduct_signature_info": "Signature Information",
+  "code_of_conduct_signed": "Code of conduct successfully signed",
+  "code_of_conduct_load_error": "Could not load code of conduct",
+  "code_of_conduct_sign_error": "Could not sign code of conduct",
   "dashboard": {
     "status": {
       "available": {
@@ -81,6 +95,8 @@
     "photography": "Photography",
     "photo_editing": "Photo editing",
     "call_center": "Call center",
-    "admin": "Admin"
+    "board_member_service": "Board Member Service",
+    "consulting": "Consulting",
+    "board_chair_service": "Board Chair Service"
   }
 }

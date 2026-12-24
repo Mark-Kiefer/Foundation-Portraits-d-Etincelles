@@ -9,6 +9,7 @@ import AvailabilitySection from "./AvailabilitySection";
 import VolunteerActivitiesSection from "./VolunteerActivitiesSection";
 import SaveButton from "./SaveButton";
 import ContributionsSection from "./ContributionsSection/ContributionsSection";
+import CodeOfConduct from "./CodeOfConduct";
 
 const volunteerTypes = [
   "Photographer",
@@ -213,6 +214,8 @@ function DashBoard() {
       />
 
       <SaveButton saving={saving} onSave={handleSave} />
+
+      <CodeOfConduct />
 
       <ContributionsSection />
     </div>

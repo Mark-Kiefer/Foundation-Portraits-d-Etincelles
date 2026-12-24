@@ -1,5 +1,5 @@
 {
-  "organization": "Foundation Portraits d'Étincelles",
+  "organization": "Fondation Portraits d'Étincelles",
   "welcome": "Bonjour",
   "email": "E-mail",
   "email placeholder": "vous@exemple.com",
@@ -53,10 +53,24 @@
   "contributions_history": "Historique des contributions",
   "edit": "Modifier",
   "delete": "Supprimer",
+  "code_of_conduct": "Code de Conduite",
+  "code_of_conduct_not_available": "Code de conduite non disponible",
+  "current_version": "Version actuelle: ",
+  "code_of_conduct_view": "Consulter le code de conduite",
+  "code_of_conduct_last_signed": "Code de conduite signé pour la dernière fois: ",
+  "code_of_conduct_next_renewal": "Date du prochain renouvellement du code de conduite: ",
+  "code_of_conduct_sign_required": "Votre signature est requise.",
+  "code_of_conduct_agree": "Accepter le code de conduite",
+  "code_of_conduct_sign": "Signe",
+  "code_of_conduct_current": "Code de conduite à joure",
+  "code_of_conduct_signature_info": "Informations relatives à la signature",
+  "code_of_conduct_signed": "Code de conduite signé avec succès",
+  "code_of_conduct_load_error": "Impossible de charger le code de conduite",
+  "code_of_conduct_sign_error": "Impossible de signer le code de conduitet",
   "dashboard": {
     "status": {
       "available": {
-        "label": "Actif et disponible",
+        "label": "Actif·ve et disponible",
         "description": "Je suis actuellement disponible pour faire du bénévolat."
       },
       "unavailable": {
@@ -72,8 +86,8 @@
   "volunteerTypes": {
     "Photographer": "Photographe",
     "Photo Editing": "Retouche et édition de photos",
-    "Call Centre": "Centre d’appels",
-    "Board Of Directors": "Conseil d’administration",
+    "Call Centre": "Centre d'appels",
+    "Board Of Directors": "Conseil d'administration",
     "Administrative Tasks": "Tâches administratives"
   },
   "activities": {
@@ -81,6 +95,8 @@
     "photography": "Photographie",
     "photo_editing": "Retouche photo",
     "call_center": "Centre d'appels",
-    "admin": "Administration"
+    "board_member_service": "Fonctions de membre du conseil d'administration",
+    "consulting": "Services-conseils",
+    "board_chair_service": "Fonction de président du conseil d'administration"
   }
 }

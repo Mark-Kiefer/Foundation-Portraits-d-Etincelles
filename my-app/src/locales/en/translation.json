@@ -83,6 +83,9 @@
       }
     }
   },
+  "available": "Active and available",
+  "unavailable": "Temporarily unavailable",
+  "inactive": "Inactive",
   "volunteerTypes": {
     "Photographer": "Photographer",
     "Photo Editing": "Photo Editing / Retouching",

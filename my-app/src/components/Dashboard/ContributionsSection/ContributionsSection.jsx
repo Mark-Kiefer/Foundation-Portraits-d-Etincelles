@@ -10,7 +10,7 @@ import ContributionSummary from "./ContributionSummary";
 
 function ContributionsSection() {
   const { user } = useAuth();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
 
   const [activityTypes, setActivityTypes] = useState([]);
   const [logs, setLogs] = useState([]);
@@ -26,7 +26,7 @@ function ContributionsSection() {
     try {
       const { data: types, error: typesError } = await supabase
         .from("volunteer_activity_types")
-        .select("id, activity, hourly_rate, active, slug")
+        .select("id, activity, hourly_rate, active, slug_english, slug_french")
         .eq("active", true)
         .order("activity");
 
@@ -35,11 +35,10 @@ function ContributionsSection() {
       const { data: entries, error: entriesError } = await supabase
         .from("volunteer_activity_logs")
         .select(
-          "id, activity_type_id, activity_date, duration_minutes, hourly_rate, description, created_at, volunteer_id",
+          "id, activity_type_id, activity_date, duration_minutes, hourly_rate, description, volunteer_id",
         )
         .eq("volunteer_id", user.id)
-        .order("activity_date", { ascending: false })
-        .order("created_at", { ascending: false });
+        .order("activity_date", { ascending: false });
 
       if (entriesError) throw entriesError;
 
@@ -50,7 +49,10 @@ function ContributionsSection() {
           return {
             ...entry,
             activity: type?.activity ?? null,
-            activity_slug: type?.slug ?? null,
+            activity_slug:
+              i18n.language === "fr"
+                ? (type?.slug_french ?? type?.slug_english ?? null)
+                : (type?.slug_english ?? type?.slug_french ?? null),
           };
         }),
       );

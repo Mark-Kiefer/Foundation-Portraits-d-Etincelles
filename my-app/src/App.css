@@ -308,6 +308,29 @@
   font-weight: 500;
 }
 
+/* Admin forms */
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.admin-form label:not(.conduct-checkbox) {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.admin-form input[type="file"] {
+  cursor: pointer;
+}
+
+.admin-form button[type="submit"] {
+  align-self: flex-start;
+  min-width: 120px;
+}
+
 /* Boxes */
 .light-box {
   background: white;

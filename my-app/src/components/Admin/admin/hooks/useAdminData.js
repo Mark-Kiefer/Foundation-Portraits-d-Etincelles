@@ -10,6 +10,8 @@ export function useAdminData() {
   const [volunteerTypes, setVolunteerTypes] = useState([]);
   const [links, setLinks] = useState([]);
   const [logs, setLogs] = useState([]);
+  const [currentCodeVersion, setCurrentCodeVersion] = useState(null);
+  const [wageInformation, setWageInformation] = useState([]);
 
   // Load the shared admin datasets together so the tabs stay in sync after updates.
   const loadData = useCallback(async () => {
@@ -22,12 +24,21 @@ export function useAdminData() {
         typesResult,
         linksResult,
         logsResult,
+        currentCodeVersionResult,
+        wageInformationResult,
       ] = await Promise.all([
         supabase.from("profiles").select("*").order("full_name"),
         supabase.from("availability").select("*"),
         supabase.from("volunteer_types").select("*"),
         supabase.from("profile_to_volunteer_types").select("*"),
         supabase.from("volunteer_activity_logs").select("*"),
+        supabase
+          .from("code_of_conduct_versions")
+          .select("id, version_label, published_at")
+          .order("published_at", { ascending: false })
+          .limit(1)
+          .maybeSingle(),
+        supabase.from("volunteer_activity_types").select("*"),
       ]);
 
       const results = [
@@ -36,6 +47,8 @@ export function useAdminData() {
         typesResult,
         linksResult,
         logsResult,
+        currentCodeVersionResult,
+        wageInformationResult,
       ];
 
       const firstError = results.find((result) => result.error)?.error;
@@ -52,6 +65,8 @@ export function useAdminData() {
       setVolunteerTypes(typesResult.data || []);
       setLinks(linksResult.data || []);
       setLogs(logsResult.data || []);
+      setCurrentCodeVersion(currentCodeVersionResult.data || null);
+      setWageInformation(wageInformationResult.data || null);
     } catch (error) {
       console.error("Unable to load admin data:", error);
       toast.error(error.message || "Unable to load admin data");
@@ -67,6 +82,8 @@ export function useAdminData() {
     volunteerTypes,
     links,
     logs,
+    currentCodeVersion,
+    wageInformation,
     loadData,
   };
 }

@@ -14,7 +14,7 @@ function ActivityLogForm({
   onSave,
   onCancel,
 }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
 
   const [activityTypeId, setActivityTypeId] = useState("");
   const [activityDate, setActivityDate] = useState(getLocalDate());
@@ -82,7 +82,7 @@ function ActivityLogForm({
             <option value="">{t("contributions_select_activity")}</option>
             {activityTypes.map((type) => (
               <option key={type.id} value={type.id}>
-                {t(`activities.${type.slug}`)}
+                {i18n.language === "fr" ? type.slug_french : type.slug_english}
               </option>
             ))}
           </select>

@@ -7,11 +7,15 @@ import { useAdminData } from "./admin/hooks/useAdminData";
 import VolunteersTab from "./admin/tabs/VolunteersTab";
 import OverviewTab from "./admin/tabs/OverviewTab";
 import ReportsTab from "./admin/tabs/ReportsTab";
+import UpdateWages from "./admin/tabs/UpdateWages";
+import UpdateCodeOfConduct from "./admin/tabs/CodeOfConductTab";
 
 const TABS = [
   { id: "volunteers", label: "Volunteers" },
   { id: "overview", label: "Availability & Activities" },
   { id: "reports", label: "Reports" },
+  { id: "updateCodeOfConduct", label: "Update Code of Conduct" },
+  { id: "updateWages", label: "Update Wages" },
 ];
 
 function Admin() {
@@ -26,18 +30,20 @@ function Admin() {
     volunteerTypes,
     links,
     logs,
+    currentCodeVersion,
+    wageInformation,
     loadData,
   } = useAdminData();
 
   // Build lookup maps once instead of repeatedly searching the reference arrays.
   const availabilityById = useMemo(
     () => Object.fromEntries(availability.map((item) => [item.id, item])),
-    [availability]
+    [availability],
   );
 
   const typeById = useMemo(
     () => Object.fromEntries(volunteerTypes.map((item) => [item.id, item])),
-    [volunteerTypes]
+    [volunteerTypes],
   );
 
   const typesFor = (profileId) =>
@@ -135,6 +141,14 @@ function Admin() {
 
       {activeTab === "reports" && (
         <ReportsTab volunteers={volunteers} logs={logs} />
+      )}
+
+      {activeTab === "updateCodeOfConduct" && (
+        <UpdateCodeOfConduct currentVersion={currentCodeVersion} />
+      )}
+
+      {activeTab === "updateWages" && (
+        <UpdateWages wageInformation={wageInformation} />
       )}
     </div>
   );

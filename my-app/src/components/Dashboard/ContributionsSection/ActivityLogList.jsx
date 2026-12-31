@@ -38,9 +38,7 @@ function ActivityLogList({ logs, onEdit, onDelete }) {
           <article className="two-wide-grid-90-10 border-top" key={entry.id}>
             <div>
               <div className="two-wide-grid">
-                <p className="font-small">
-                  {t(`activities.${entry.activity_slug}`)}
-                </p>
+                <p className="font-small">{entry.activity_slug}</p>
                 <p className="left-align-item light-font">
                   {formatDuration(entry.duration_minutes, t)}
                 </p>

@@ -92,14 +92,5 @@
     "Call Centre": "Centre d'appels",
     "Board Of Directors": "Conseil d'administration",
     "Administrative Tasks": "Tâches administratives"
-  },
-  "activities": {
-    "travel": "Déplacements",
-    "photography": "Photographie",
-    "photo_editing": "Retouche photo",
-    "call_center": "Centre d'appels",
-    "board_member_service": "Fonctions de membre du conseil d'administration",
-    "consulting": "Services-conseils",
-    "board_chair_service": "Fonction de président du conseil d'administration"
   }
 }

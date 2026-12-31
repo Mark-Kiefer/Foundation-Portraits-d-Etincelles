@@ -169,7 +169,7 @@ function CodeOfConduct() {
             </div>
           )}
 
-          {signature && (
+          {signature && !needsSignature && (
             <div className="margin-top conduct-signing pad-top">
               <h2>{t("code_of_conduct_signature_info")}</h2>
 

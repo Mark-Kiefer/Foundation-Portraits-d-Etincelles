@@ -92,14 +92,5 @@
     "Call Centre": "Call Centre",
     "Board Of Directors": "Board of Directors",
     "Administrative Tasks": "Administrative Tasks"
-  },
-  "activities": {
-    "travel": "Travel",
-    "photography": "Photography",
-    "photo_editing": "Photo editing",
-    "call_center": "Call center",
-    "board_member_service": "Board Member Service",
-    "consulting": "Consulting",
-    "board_chair_service": "Board Chair Service"
   }
 }
